@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+      <div class="root">
+          
+          <div class="items">
+
+                <header>
+                  <h1>Student DashBoard</h1>
+                </header>
+
+            <div class="body">
+                <div class="input">
+                     <input type="text" placeholder="Enter your courses" id="course">
+                </div>
+
+               <div class="button">
+                 <div>
+                    <button type="button" id="btn-course-add">Add</button>
+                </div>
+                <div>
+                    <button type="button" id="btn-course-get" class="get">Get</button>
+                </div>
+               </div>
+            </div>
+
+                <div>
+                    <ul id="course-list">
+
+                     </ul>
+                </div>
+
+            <div class="body">
+                   <div class="input">
+                    <input type="text" placeholder="Enter your marks" id="mark">
+                </div>
+               <div class="button">
+
+                     <div>
+                    <button type="button" id="btn-mark-add">Add</button>
+                </div>
+                  <div>
+                    <button type="button" id="btn-mark-get"  class="get">Get</button>
+                </div>
+
+               </div>
+                
+
+            </div>
+
+            <div>
+                 <ul id="mark-list">
+
+                </ul>
+            </div>
+
+            <div class="body">
+                <div class="input">
+                    <input type="text" placeholder="Enter you attendance" id="attendance">
+                </div>
+              <div class="button">
+
+                  <div>
+                    <button type="button" id="btn-attendance-add">Add</button>
+                </div>
+                  <div>
+                    <button type="button" id="btn-attendance-get"  class="get">Get</button>
+                </div>
+
+              </div>
+                 
+            </div>
+
+
+            <div>
+                 <ul id="attendance-list">
+
+                </ul>
+            </div>
+
+                  <div class="body">
+                <div class="input">
+                    <input type="text" placeholder="Enter total working days" id="totalWorkingDays">
+                </div>
+                <div class="button">
+                    <div>
+                        <button type="button" id="btn-working-days" class="get">Add</button>
+                    </div>
+                </div>
+                 
+            </div>
+
+          </div>
+                 
+            
+            <footer>
+                <div>
+                   <div>
+                     <button id="result" type="button">
+                        Get Details
+                    </button>
+                   </div>
+                               
+                  <div>
+                      <table>
+                        <caption>Results</caption>
+                        <thead>
+                          <tr>
+                            <th>Total Courses</th>
+                            <th>Average Marks</th>
+                            <th>Overall attendance percentage</th>
+                            <th>Status Color</th>
+                          </tr>
+                        </thead>
+                        <tbody id="table-body">
+                            
+                        </tbody>
+                    </table>
+                  </div>
+                    
+                </div>
+            </footer>
+
+      </div>
+
+      <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: "Poppins", sans-serif;
+}
+
+.root{
+   max-height: 100vh;
+   overflow-x: hidden;
+}
+
+.root > .items{
+    margin: 2em 0px;
+}
+
+.root > .items> div {
+    margin: 2em 5em;
+}
+  
+.root > .items> div > ul {
+   list-style: none;
+   display: flex;
+   gap: 1em;
+}
+
+.root > .items > header{
+    margin: 2em 0px;
+}
+
+.root > .items > header > h1 {
+    text-align: center;
+}
+
+.root > .items > .body{
+margin: 1.5em 0px;
+ width: 80%;
+ margin: 1em 5em;
+ display: flex;
+ gap: 4em;
+}
+
+.root > .items > .body > .input{
+    width: 50%;
+    flex:1;
+}
+
+
+.root > .items > .body > .input > input {
+    width: 100%;
+    padding:1em 1em;
+    border:none;
+    outline:none;
+    border:1px solid #000;
+    border-radius: .5em;
+}
+
+.root > .items > .body > .button{
+  display: flex;
+  gap: 2em;
+}
+
+.root > .items > .body > .button > div > button {
+
+  padding: 1em 4em;
+  border:none;
+  outline:none;
+  background-color: #ff2500;
+  color:#fff;
+  font-size: 1.2m;
+  border-radius: 5em;
+  transition: backgroundColor 0.3s ease;
+}
+
+.root > .items > .body > .button > div > button:hover{
+    background:transparent;
+    border: 1px solid #ff2500;
+    color:#ff2500;
+}
+
+.root > .items > .body > .button > div > .get:hover{
+    background:transparent;
+    border: 1px solid green;
+    color:green;
+}
+
+.root > .items > .body > .button > div > .get{
+     padding: 1em 4em;
+  border:none;
+  outline:none;
+  background-color: green;
+  color:#fff;
+  font-size: 1.2m;
+  border-radius: 5em;
+  transition: backgroundColor 0.3s ease;
+}
+
+.root > footer {
+    margin: 2em 0px;
+}
+
+.root > footer > div >div{
+    display: flex;
+    justify-content: center;
+}
+
+.root > footer > div >div > button{
+      padding: 1em 4em;
+  border:none;
+  outline:none;
+  background-color: #000;
+  color:#fff;
+  font-size: 1.2m;
+  border-radius: 5em;
+  transition: backgroundColor 0.3s ease;
+}
+
+.root > footer > div >div > button:hover{
+      background:transparent;
+    border: 1px solid #000;
+    color:#000;
+}
+
+.root > footer > div > div > table > caption{
+    font-size:1.5em;
+    font-weight: bold;
+}
+
+.root > footer > div > div > table > thead{
+    margin: 1em 0px;
+}
+
+.root > footer > div > div > table > thead > tr > th{
+    padding: 1em 1em;
+}
+
+.root > footer > div > div{
+    margin: 2em 0px;
+}
+
+@media screen and (max-width:599px) {
+
+    .root {
+        overflow-x: hidden;
+    }
+
+    .root > .items > div,
+    .root > .items > .body {
+        margin: 1em 1em;
+        width:auto;
+    }
+
+    .root > .items > .body {
+        flex-direction: column;
+        gap: 1.5em;
+    }
+
+    .root > .items > .body > .input {
+        width: 100%; 
+    }
+
+  .root > .items > .body > .input > input
+  {
+      padding: .7em .5em;
+  }
+
+    .root > .items > .body > .button {
+        flex-direction:row;
+        justify-content: center;
+        gap: 1em;
+    }
+
+    .root > footer > div > div {
+        overflow-x: auto;
+    }
+
+    .root > footer > div > div > table > thead > tr > th{
+    padding: 1em .5em;
+}
+
+  .root > footer > div > div > table >tbody{
+      overflow-x: hidden;
+  }
+}

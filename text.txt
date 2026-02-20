@@ -1,0 +1,3 @@
+we can use single input box and get the all courses and store inside array ;
+we can get the mark for the size of the course array and store the mark inside mark_array;
+get the attendance for each courses 
